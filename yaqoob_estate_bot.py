@@ -8,11 +8,11 @@ app = Flask(__name__)
 #  CONFIG  — same credentials as your bot.py
 # ─────────────────────────────────────────────
 VERIFY_TOKEN    = "zenzed_bot_token"
-ACCESS_TOKEN    = os.environ.get("ACCESS_TOKEN", "EAAVbZA5udWWQBRV0NEWNAz9XHoRQF2FZCrZCfKRD32JCguYHFkdqRhSriWTjo9zaUWy9Gl2ZCFpQX8zVIV3KP3w0NQU0q0prZA6mSOi2ECj8LK9ZB5v2ZCdGNwzGuxl4FKSR4e6Olg4Ohd7CcwDhM8KNCOdKf4JV6LfZBR2nl4oRPhNcO9VxULuVpdSeKZAbaaANerJUyT9l68yXeZCLenJs5joeeydZBAx6DSn099wl5DeU7H3lMZAFUtZB8aTQZAWvZCsQxvjDiVUu8zlqgg24ThkcbuErCYIwwZDZD")
-PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID", "1116693194858620")
+ACCESS_TOKEN = os.environ.get("ACCESS_TOKEN", "EAAVqHBp2RZA0BRXkskfl05NKDZAk9DzFNZAucDFBzcetqGjzYV1RJoMSZAJjEWyNG2xuxbKtHMm1UWV6qCTWDPkXXz7qtldVOywxowudH5PEFSnrVmWFMUFMLIDIPsuw7KD0Ew5b6k7LEyA8h5fEdMs46RopTaztdmiUo7DIosjRLXa08LtDEdC46rvmsQ1h6dKDovuqNTF0ZCU0emzqXyFWxhw3eAwNpeFSPMHjxoIch70yGvmNkc1K7r4Tr5ZBYpgK8AQTp9vV3otOoShSpvS7xq")
+PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID", "1145218648665158")
 AGENT_NUMBER    = "923218169596"
 
-API_URL = f"https://graph.facebook.com/v19.0/{PHONE_NUMBER_ID}/messages"
+API_URL = f"https://graph.facebook.com/v20.0/{PHONE_NUMBER_ID}/messages"
 HEADERS = {
     "Authorization": f"Bearer {ACCESS_TOKEN}",
     "Content-Type":  "application/json",
